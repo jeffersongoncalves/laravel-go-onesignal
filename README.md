@@ -2,6 +2,10 @@
 
 # Laravel Go OneSignal
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-onesignal?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-onesignal/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-onesignal/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-onesignal/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-onesignal?style=flat-square)](LICENSE.md)
+
 [OneSignal](https://documentation.onesignal.com/reference) API client for [Laravel for Go](https://go.laravel.com): push, email and SMS notifications, segments, users, templates and app info.
 
 Go port of [jeffersongoncalves/laravel-onesignal](https://github.com/jeffersongoncalves/laravel-onesignal).
